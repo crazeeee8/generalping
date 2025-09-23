@@ -7,7 +7,7 @@ from selenium.webdriver.chrome.options import Options
 # --- V V V --- CONFIGURE YOUR BOT HERE --- V V V ---
 
 # The full website URL you want the bot to open.
-TARGET_URL = "https://confluence-engine-v2-0.onrender.com/" 
+TARGET_URL = "https://confluence-engine-v2-0.onrender.com" 
 
 # How many minutes the browser should stay open before closing.
 STAY_OPEN_MINUTES = 1
@@ -55,4 +55,5 @@ def open_and_close_website():
 if __name__ == "__main__":
     print("Bot script started for a single run.")
     open_and_close_website()
+
     print("Single run has finished.")
